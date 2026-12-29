@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Profile | Grand Palace Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="profile-page">
+
+    <header class="dashboard-header">
+    <h1>Grand Palace Hotel</h1>
+    <a href="dashboard.html">Dashboard</a>
+    </header>
+
+    <main class="dashboard-container">
+        <h2>Staff Profile</h2>
+
+        <section class="form-container profile-card">
+            <h3>Edit Staff Information</h3>
+
+            <form id="profileForm">
+
+                <div class="form-group">
+                    <label for="profileUsername">Username</label>
+                    <input
+                        type="text"
+                        id="profileUsername"
+                        required
+                    >
+                </div>
+
+                <h3>Change Password</h3>
+
+                <div class="form-group">
+                    <label for="currentPassword">Current Password</label>
+                    <input
+                        type="password"
+                        id="currentPassword"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="newPassword">New Password</label>
+                    <input
+                        type="password"
+                        id="newPassword"
+                        placeholder="Enter new password"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm New Password</label>
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm new password"
+                    >
+                </div>
+
+                <button type="submit">Save Changes</button>
+
+                <p id="profileMessage"></p>
+
+            </form>
+        </section>
+    </main>
+
+    <script src="js/profile.js"></script>
+
+</body>
+</html>

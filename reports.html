@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reports | Grand Palace Hotel</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+        <h2>Grand Palace Hotel</h2>
+        <a href="dashboard.html" class="logout-btn">Dashboard</a>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="dashboard-welcome">
+            <h1>Hotel Reports</h1>
+            <p>View hotel reservations and management statistics.</p>
+        </section>
+
+        <!-- Report Statistics -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Rooms</h3>
+                <p id="reportTotalRooms">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Guests</h3>
+                <p id="reportTotalGuests">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Reservations</h3>
+                <p id="reportTotalReservations">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Confirmed</h3>
+                <p id="reportConfirmed">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="reportPending">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Cancelled</h3>
+                <p id="reportCancelled">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Revenue</h3>
+                <p id="reportRevenue">0 Birr</p>
+            </div>
+
+        </section>
+
+        <!-- Reservation Report -->
+        <section class="reservations-list">
+
+            <h2>Reservation Report</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Reservation ID</th>
+                            <th>Guest Name</th>
+                            <th>Room Number</th>
+                            <th>Check-in</th>
+                            <th>Check-out</th>
+                            <th>Total Cost</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="reportTableBody">
+                        <tr>
+                            <td colspan="7">No reservations found.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <button type="button"
+                class="reservation-btn"
+                onclick="window.print()">
+            Print Report
+        </button>
+
+    </main>
+
+    <script src="js/reports.js"></script>
+
+</body>
+</html>

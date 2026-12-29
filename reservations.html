@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reservations | Grand Palace Hotel</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="dashboard-header">
+        <h2>Grand Palace Hotel</h2>
+        <a href="dashboard.html" class="logout-btn">Dashboard</a>
+    </header>
+
+    <main class="dashboard-container">
+
+        <!-- Page Heading -->
+        <section class="dashboard-welcome">
+            <h1>Reservation Management</h1>
+            <p>Create and manage guest reservations.</p>
+        </section>
+
+        <!-- New Reservation Form -->
+        <section class="reservation-form-section">
+
+            <h2>New Reservation</h2>
+
+            <form id="reservationForm">
+
+                <div class="reservation-grid">
+
+                    <div class="form-group">
+                        <label for="guestName">Guest Full Name</label>
+                        <input
+                            type="text"
+                            id="guestName"
+                            placeholder="Enter guest name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guestPhone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="guestPhone"
+                            placeholder="Enter phone number"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+    <label for="roomNumber">Room Number</label>
+    <select id="roomNumber" required>
+        <option value="">Select a Room</option>
+    </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="checkIn">Check-in Date</label>
+                        <input type="date" id="checkIn" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="checkOut">Check-out Date</label>
+                        <input type="date" id="checkOut" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reservationStatus">
+                          reservation Status
+                        </label>
+                        <select id="reservationStatus" required>
+                            <option value="Confirmed">Confirmed</option>
+                            <option value="Pending">Pending</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="reservation-btn">
+                    Create Reservation
+                </button>
+
+                <p id="reservationMessage"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Reservations Table -->
+        <section class="reservations-list">
+
+    <h2>All Reservations</h2>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="reservationSearch"
+            placeholder="Search by guest name, phone, room or reservation ID..."
+        >
+    </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Reservation ID</th>
+                            <th>Guest Name</th>
+                            <th>Phone</th>
+                            <th>Room</th>
+                            <th>Check-in</th>
+                            <th>Check-out</th>
+                            <th>Total Cost</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="reservationTableBody">
+                        <tr>
+                            <td colspan="9">No reservations found.</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/reservations.js"></script>
+
+</body>
+</html>
